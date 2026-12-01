@@ -29,7 +29,7 @@ Then visit `http://localhost:8000`.
 - Metrics and project descriptions are based on the supplied resume and previous career details.
 - Illustrations are CSS/SVG conceptual graphics, **not screenshots** or representations of actual internal systems.
 - Proprietary source code and sensitive infrastructure details are intentionally excluded.
-- Contact email: `hassan.cheema286@gmail.com`.
+- Contact email: `ali.hassancheema@gmail.com`.
 - Add your verified LinkedIn URL and a project-approved portrait if you want them shown.
 - Add only approved screenshots that contain no personal data, customer identifiers, API keys, internal addresses or other sensitive information.
 
