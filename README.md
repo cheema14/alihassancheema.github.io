@@ -41,3 +41,7 @@ Verify that `index.html` and `azag-case-study.html` appear in the final output. 
 - The source report includes confidential implementation details and is **not** included in this distribution.
 - The PAF screenshots have had personally identifiable details redacted; verify publication approval before making them public.
 - Do not upload production source, internal logs, private operational dashboards, tokens, account records or secrets.
+
+## V4 case study design fix
+
+AZAG's case study uses its own `case-study-v4.css` stylesheet. This removes dependence on cached versions of the homepage stylesheet and fixes the overlapping navigation/hero, narrow workflow layout, and section spacing. When publishing, upload **all** V4 files to the repository root. The homepage retains its existing styling.

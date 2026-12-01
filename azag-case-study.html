@@ -1,11 +1,76 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b1722"><meta name="description" content="AZAG: a high-volume Laravel engineering case study by Ali Hassan Cheema, explaining product architecture, asynchronous processing and traceable application lifecycles without exposing private details."><title>AZAG Engineering Case Study — Ali Hassan Cheema</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script></head>
-<body><a class="skip-link" href="#main">Skip to content</a>
-<header class="header"><div class="container nav-shell"><a class="logo" href="index.html" aria-label="Portfolio home"><span class="logo-mark">ac<span>.</span></span><span class="logo-text">ALI HASSAN CHEEMA</span></a><button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation"><span></span><span></span><span></span></button><nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="index.html#about">About</a><a href="index.html#work">Selected work</a><a href="index.html#expertise">Expertise</a><a href="index.html#experience">Experience</a><a class="nav-cta" href="mailto:hassan.cheema286@gmail.com">Let's talk ↗</a></nav></div></header>
-<main id="main">
-<section class="case-hero section-dark"><div class="container"><a class="case-back" href="index.html#work">← All selected work</a><div class="eyebrow">ENGINEERING CASE STUDY <span class="eyebrow-line"></span> PUBLIC-SECTOR PLATFORM</div><h1>Building a <em>traceable</em> application journey at scale.</h1><p class="case-lead">AZAG (Apni Zameen Apna Ghar) is a public housing application platform. My work centered on building the Laravel and MySQL system that connects citizen-facing applications with back-office processing and external integrations.</p><div class="case-stats"><div><strong>450,000+</strong><span>Applications handled</span></div><div><strong>Laravel + MySQL</strong><span>Core application stack</span></div><div><strong>APIs + queues</strong><span>Integration and processing</span></div></div></div></section>
-<section class="case-section"><div class="container case-layout"><div class="case-side"><span class="section-number">01 / THE CHALLENGE</span><h2>One journey.<br><em>Many stages.</em></h2></div><div class="case-copy"><p class="lead">A citizen completing a form is only one part of the system. The harder engineering problem is making the entire application lifecycle understandable and manageable.</p><p>Creating an account, submitting an application, completing external checks, recording review decisions and communicating outcomes are distinct milestones. The platform has to preserve that distinction for citizens, administrators and operational teams.</p><p>My responsibilities included application architecture, data modeling, backend development, integrations, processing workflows and production support.</p></div></div></section>
-<section class="case-section case-process-section"><div class="container"><span class="section-number">02 / HIGH-LEVEL WORKFLOW</span><h2 class="case-heading">From submission to decision.</h2><p class="case-intro">A conceptual view of the product journey. The diagram intentionally excludes private service endpoints, business rules and operational specifics.</p><div class="case-steps" role="list"><div class="case-step" role="listitem"><small>01</small><h3>Secure onboarding</h3><p>Validate inputs and establish an account before the application journey begins.</p></div><div class="case-step" role="listitem"><small>02</small><h3>Guided application</h3><p>Collect and validate application information progressively, with a clear submission milestone.</p></div><div class="case-step" role="listitem"><small>03</small><h3>External checks</h3><p>Connect with verification services through backend integrations and asynchronous processing where appropriate.</p></div><div class="case-step" role="listitem"><small>04</small><h3>Field review</h3><p>Support assigned reviewers with a structured way to record assessment outcomes.</p></div><div class="case-step" role="listitem"><small>05</small><h3>Administrative decision</h3><p>Maintain traceable decisions as a separate stage from initial submission.</p></div><div class="case-step" role="listitem"><small>06</small><h3>Outcome visibility</h3><p>Surface recorded outcomes through appropriate user-facing and administrative views.</p></div></div></div></section>
-<section class="case-section"><div class="container case-layout"><div class="case-side"><span class="section-number">03 / ENGINEERING DECISIONS</span><h2>Engineering the<br><em>unseen work.</em></h2></div><div class="case-copy"><div class="decision"><span>01 / RESPONSE TIME</span><h3>Keep the request path focused.</h3><p>Separated immediate user actions from time-consuming integration and data-processing tasks with Laravel queues and batch workflows. This is a practical trade-off: more operational coordination in exchange for a simpler interactive request path.</p></div><div class="decision"><span>02 / DATA INTEGRITY</span><h3>Model milestones explicitly.</h3><p>Distinguished account registration, application submission, verification, review and final outcomes as separate business events. That distinction matters for correct user messaging, state handling and operational reporting.</p></div><div class="decision"><span>03 / INTEGRATIONS</span><h3>Make external dependencies part of the design.</h3><p>Built backend integration workflows for identity-related checks while considering external response times, processing dependencies and the need to diagnose integration outcomes.</p></div><div class="decision"><span>04 / MAINTAINABILITY</span><h3>Build for operations, not just launch.</h3><p>Designed around the realities of administrative workflows, repeat processing, structured review and production troubleshooting rather than treating the public form as the whole product.</p></div></div></div></section>
-<section class="case-section case-takeaway"><div class="container"><span class="section-number">04 / TAKEAWAY</span><h2>Scale is not just a number.<br><em>It's lifecycle clarity.</em></h2><p>What this work reinforced for me is the importance of separating user-facing actions from long-running processing, modeling business states carefully and understanding how a system will be supported after release.</p><div class="case-actions"><a class="btn btn-primary" href="https://azag.punjab.gov.pk/" target="_blank" rel="noopener noreferrer">Visit public portal ↗</a><a class="btn btn-ghost" href="index.html#work">See other projects ↗</a></div><p class="case-disclaimer">This is a high-level account of engineering work based on a codebase review, not a live production audit. Screenshots of private dashboards, internal endpoints, sensitive processing rules and confidential operational details are intentionally excluded.</p></div></section>
-</main><footer class="footer section-dark"><div class="container footer-content"><div>© <span id="year">2026</span> Ali Hassan Cheema</div><span>Product engineering · Backend systems · Laravel</span><a href="index.html">Portfolio home ↑</a></div></footer></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1722">
+  <meta name="description" content="How I built a high-volume Laravel and MySQL application platform: scalable workflows, integrations, data modeling, and operational reliability.">
+  <title>AZAG — Engineering Case Study | Ali Hassan Cheema</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="case-study-v4.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav-wrap">
+      <a href="index.html" class="brand" aria-label="Ali Hassan Cheema, portfolio home"><span class="brand-icon">ac<span>.</span></span><span class="brand-name">ALI HASSAN CHEEMA</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation"><a href="index.html#about">About</a><a href="index.html#work">Selected work</a><a href="index.html#expertise">Expertise</a><a href="index.html#experience">Experience</a><a class="nav-button" href="mailto:hassan.cheema286@gmail.com">Let's talk ↗</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <a href="index.html#work" class="back-link">← Back to selected work</a>
+        <div class="kicker"><span class="kicker-line"></span> FEATURED ENGINEERING CASE STUDY <span class="kicker-sep">/</span> PUBLIC-SECTOR PLATFORM</div>
+        <h1>Building a <em>traceable</em><br class="desktop-break"> application journey at scale<span class="lime">.</span></h1>
+        <p class="hero-intro">A citizen-facing housing application platform built on Laravel and MySQL, connecting guided applications with backend processing, external verification and administrative workflows.</p>
+        <div class="hero-metrics" aria-label="Project overview">
+          <div><strong>450,000+</strong><span>Applications handled</span></div>
+          <div><strong>Laravel &amp; MySQL</strong><span>Core technologies</span></div>
+          <div><strong>End-to-end</strong><span>Engineering ownership</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="content-section intro-section">
+      <div class="wrap two-col">
+        <div class="section-heading"><span class="section-index">01 / THE CHALLENGE</span><h2>One journey.<br><em>Many stages.</em></h2></div>
+        <div class="rich-copy"><p class="lead">Building the form was only part of the engineering challenge. The larger task was keeping each stage of the application lifecycle clear and manageable.</p><p>Account onboarding, application submission, external checks, field assessments and administrative decisions each represent a different milestone. Treating them as separate events helps users understand their progress and helps operations teams manage cases consistently.</p><p>My responsibilities covered application architecture, data modeling, backend development, integrations, processing workflows and production support.</p></div>
+      </div>
+    </section>
+    <section class="content-section workflow-section">
+      <div class="wrap">
+        <div class="section-heading section-heading-wide"><span class="section-index">02 / THE PRODUCT JOURNEY</span><h2>From application<br><em>to outcome.</em></h2><p class="section-description">A simplified view of the citizen and administrative journey. Internal service details, private decision rules and operational specifics are intentionally omitted.</p></div>
+        <div class="workflow-grid" role="list">
+          <article class="step-card" role="listitem"><div class="step-top"><span class="step-number">01</span><span class="step-symbol" aria-hidden="true">↗</span></div><h3>Secure onboarding</h3><p>Validate information and establish an account before starting the application.</p></article>
+          <article class="step-card" role="listitem"><div class="step-top"><span class="step-number">02</span><span class="step-symbol" aria-hidden="true">↗</span></div><h3>Guided application</h3><p>Collect information in manageable stages with clear validation and submission.</p></article>
+          <article class="step-card" role="listitem"><div class="step-top"><span class="step-number">03</span><span class="step-symbol" aria-hidden="true">↗</span></div><h3>External checks</h3><p>Coordinate backend verification and longer-running processing separately.</p></article>
+          <article class="step-card" role="listitem"><div class="step-top"><span class="step-number">04</span><span class="step-symbol" aria-hidden="true">↗</span></div><h3>Field assessment</h3><p>Support authorized reviewers in recording structured assessment outcomes.</p></article>
+          <article class="step-card" role="listitem"><div class="step-top"><span class="step-number">05</span><span class="step-symbol" aria-hidden="true">↗</span></div><h3>Departmental review</h3><p>Keep decisions and case history distinct from initial citizen submissions.</p></article>
+          <article class="step-card" role="listitem"><div class="step-top"><span class="step-number">06</span><span class="step-symbol" aria-hidden="true">✓</span></div><h3>Outcome visibility</h3><p>Present recorded results through appropriate public and administrative views.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="content-section decisions-section">
+      <div class="wrap two-col">
+        <div class="section-heading"><span class="section-index">03 / ENGINEERING DECISIONS</span><h2>The work<br><em>behind the screen.</em></h2><p class="aside-note">The architecture matters as much as the interface. These are the trade-offs that shaped my approach.</p></div>
+        <div class="decision-list">
+          <article class="decision"><div class="decision-index">01 / PERFORMANCE</div><h3>Keep user-facing requests focused.</h3><p>Used queues and batch-processing workflows to separate time-consuming tasks from interactions that need a timely response. That adds processing coordination, but helps keep the user journey responsive.</p></article>
+          <article class="decision"><div class="decision-index">02 / DATA MODELING</div><h3>Make the business milestones explicit.</h3><p>Designed around distinct lifecycle stages rather than treating registration, submission, verification and review as interchangeable. Clear state boundaries support better communication and operational handling.</p></article>
+          <article class="decision"><div class="decision-index">03 / INTEGRATIONS</div><h3>Account for external dependencies.</h3><p>Developed backend integrations for identity-related checks while considering response times, processing dependencies and how integration outcomes can be investigated.</p></article>
+          <article class="decision"><div class="decision-index">04 / OPERATIONS</div><h3>Design for the day after launch.</h3><p>Considered the ongoing realities of high-volume records, administrative review, repeat processing and production troubleshooting, not just the initial application form.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="takeaway-section">
+      <div class="wrap takeaway-grid"><div><span class="section-index">04 / WHAT I LEARNED</span><h2>Scale isn't just volume.<br><em>It's clarity across the lifecycle.</em></h2></div><div class="takeaway-copy"><p>The biggest lesson was to keep the user-facing journey separate from longer-running work, model business states carefully, and build software that can be supported after release.</p><div class="actions"><a class="button-primary" href="https://azag.punjab.gov.pk/" target="_blank" rel="noopener noreferrer">Visit public portal ↗</a><a class="button-secondary" href="index.html#work">Explore other projects ↗</a></div></div></div>
+      <div class="wrap"><p class="disclaimer">This case study describes high-level engineering work, not a live production audit. Private screens, internal endpoints, sensitive validation details and confidential operational information have intentionally been excluded.</p></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><span>© <span id="year">2026</span> Ali Hassan Cheema</span><span>Backend engineering · Laravel · Product delivery</span><a href="index.html">Portfolio home ↑</a></div></footer>
+</body>
+</html>
