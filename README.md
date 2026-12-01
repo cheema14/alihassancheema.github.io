@@ -1,22 +1,43 @@
-# Ali Hassan Cheema — Engineering Portfolio (v2)
+# Ali Hassan Cheema — Engineering Portfolio (v3)
 
-Static portfolio for GitHub Pages. Responsive, built with HTML, CSS and vanilla JavaScript.
+A static, responsive portfolio for GitHub Pages, built with HTML, CSS and JavaScript. No build process required.
 
-## What's new in v2
-- Professional portrait and verified LinkedIn URL.
-- Official public links to AZAG, CATI and PAF Skyviews.
-- PAF Skyviews is one unified case study covering mobile/API order flows, event-driven printing, real-time notifications, member billing with outstanding balances, and vendor goods receipt.
-- Screenshots are sanitized to obscure member information and identifiers before publishing.
-- Removed inaccurate PAF attendance/reporting claims and duplicate PAF case study.
+## In this release
+- AZAG high-level public engineering case study (`azag-case-study.html`), based on the supplied workflow review.
+- Describes lifecycle design, backend ownership, API integration and queued processing without disclosing private endpoints, internal status values, implementation defects, credentials, or internal source paths.
+- Preserves V2: professional portrait, LinkedIn, live project URLs, consolidated PAF Skyviews case study, and redacted PAF screenshots.
 
-## Deploy
-Copy all files including `assets/` into the root of your GitHub Pages repository. Commit and push to `main`. In Settings → Pages choose `Deploy from a branch`, `main` and `/(root)` if not already configured.
+## Files
+- `index.html`: homepage
+- `azag-case-study.html`: AZAG engineering case study
+- `styles.css`, `script.js`: style and behavior
+- `assets/`: portrait, favicon, redacted screenshots
+
+## Publish to GitHub Pages
+
+The GitHub account is `cheema14`. For a project repository named `alihassancheema.github.io`, the normal URL is `https://cheema14.github.io/alihassancheema.github.io/`. For the cleaner address `https://cheema14.github.io/`, rename the repository to `cheema14.github.io`.
+
+**Important**: Extract this ZIP and copy its **contents** into your checked-out repository's root, not as a nested folder. GitHub must show `index.html` at the root of its published branch.
 
 ```bash
-git add index.html styles.css script.js assets README.md
-git commit -m "Update portfolio with verified PAF Skyviews case study and photos"
-git push origin main
+# from the folder containing your local Git repository
+pwd
+git remote -v
+git branch --show-current
+ls -l index.html azag-case-study.html styles.css script.js
+
+git add -A
+git commit -m "Add AZAG engineering case study and refresh portfolio"
+git push -u origin main
+
+git fetch origin
+git ls-tree --name-only origin/main
 ```
 
+Verify that `index.html` and `azag-case-study.html` appear in the final output. Then open `Settings > Pages` on that repository, confirm branch `main` and `/(root)`, and check `Actions` for the Pages deployment status. If files are on GitHub but not deployed, review the Pages build status. If not present, investigate the remote/branch and whether the copy was made into the Git repository directory.
+
 ## Privacy
-Public screenshots were redacted; review every image yourself before public deployment. The original screenshots must **not** be copied to the repository. Personal profiles, permissions, and production data should never be uploaded without approval. External project URLs may require authentication.
+- The AZAG diagrams are conceptual, not screenshots of internal systems.
+- The source report includes confidential implementation details and is **not** included in this distribution.
+- The PAF screenshots have had personally identifiable details redacted; verify publication approval before making them public.
+- Do not upload production source, internal logs, private operational dashboards, tokens, account records or secrets.

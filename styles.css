@@ -17,3 +17,21 @@
 .project-gallery a:hover img{transform:scale(1.05)}
 .project-gallery a span{display:block;padding:8px 5px;font-size:10px;color:#4b6255;font-weight:700;text-align:center}
 @media(max-width:680px){.hero-art>img{object-position:center 30%}.project-gallery img{height:70px}.gallery-label{flex-direction:column;align-items:start;gap:3px}.project-gallery a span{font-size:9px}}
+
+/* AZAG engineering case study */
+.case-link{display:inline-flex;align-items:center;margin-right:12px;margin-top:10px;border-bottom:1px solid currentColor;font-size:12px;font-weight:800;color:#235c4c}
+.case-link:hover{color:#0c3226}
+.case-hero{padding:165px 0 83px;background:radial-gradient(circle at 78% 20%,#1e443e,transparent 48%),var(--navy)}
+.case-back{display:inline-block;margin-bottom:42px;font-size:12px;font-weight:700;color:var(--accent)}
+.case-hero h1{font:800 clamp(42px,6vw,83px)/1.1 var(--font-title);letter-spacing:-.055em;max-width:920px;margin:26px 0}
+.case-hero h1 em,.case-side h2 em,.case-heading em,.case-takeaway h2 em{font-style:normal;color:var(--accent)}
+.case-lead{max-width:790px;font-size:19px;color:#c5d4cf;line-height:1.8}
+.case-stats{border-top:1px solid #ffffff31;margin-top:55px;padding-top:28px;display:flex;gap:65px;flex-wrap:wrap}
+.case-stats div{display:flex;flex-direction:column;gap:4px}.case-stats strong{font:800 24px var(--font-title)}.case-stats span{font-size:12px;color:#aabfbb}
+.case-section{padding:104px 0}.case-layout{display:grid;grid-template-columns:1fr 1.65fr;gap:60px}.case-side h2{font:800 clamp(32px,4vw,54px)/1.2 var(--font-title);letter-spacing:-.045em;margin-top:24px}.case-side h2 em,.case-heading em{color:#587d40}.case-copy{max-width:760px}.case-copy p{color:#455b60;font-size:16px}.case-copy .lead{font-size:23px;font-weight:650;color:var(--ink);line-height:1.5}
+.case-process-section{background:#e8eee6}.case-heading{font:800 clamp(34px,5vw,58px)/1.13 var(--font-title);margin:22px 0;letter-spacing:-.045em}.case-intro{max-width:660px;color:#4c6565}
+.case-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}.case-step{border:1px solid #d4dcd1;background:#fff;border-radius:10px;padding:26px}.case-step small{color:#648b4e;font:800 12px var(--font-title)}.case-step h3{font:800 19px var(--font-title);line-height:1.25;margin:22px 0 10px}.case-step p{font-size:13px;line-height:1.7;color:#607174;margin:0}
+.decision{padding:0 0 28px;margin-bottom:32px;border-bottom:1px solid var(--line)}.decision span{font:800 11px var(--font-title);letter-spacing:1.5px;color:#65815f}.decision h3{font:800 23px var(--font-title);margin:10px 0}.decision p{margin:0}
+.case-takeaway{background:var(--navy);color:#fff}.case-takeaway h2{font:800 clamp(35px,5vw,60px)/1.14 var(--font-title);letter-spacing:-.04em;margin:25px 0}.case-takeaway>div>p{color:#c5d4cf;max-width:750px;font-size:17px}.case-actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}.case-disclaimer{font-size:12px!important;max-width:900px!important;margin-top:40px;color:#a0b3ae!important}
+@media(max-width:780px){.case-hero{padding-top:135px}.case-layout{grid-template-columns:1fr;gap:12px}.case-steps{grid-template-columns:repeat(2,1fr)}.case-section{padding:70px 0}.case-stats{gap:25px}}
+@media(max-width:520px){.case-steps{grid-template-columns:1fr}.case-stats{flex-direction:column;gap:18px}.case-hero h1{font-size:40px}}
