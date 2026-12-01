@@ -1,38 +1,22 @@
-# Ali Hassan Cheema — Engineering Portfolio
+# Ali Hassan Cheema — Engineering Portfolio (v2)
 
-Static, responsive portfolio designed for GitHub Pages. No build tools or dependencies are required.
+Static portfolio for GitHub Pages. Responsive, built with HTML, CSS and vanilla JavaScript.
 
-## Launch locally
+## What's new in v2
+- Professional portrait and verified LinkedIn URL.
+- Official public links to AZAG, CATI and PAF Skyviews.
+- PAF Skyviews is one unified case study covering mobile/API order flows, event-driven printing, real-time notifications, member billing with outstanding balances, and vendor goods receipt.
+- Screenshots are sanitized to obscure member information and identifiers before publishing.
+- Removed inaccurate PAF attendance/reporting claims and duplicate PAF case study.
 
-Open `index.html` in a browser or run:
+## Deploy
+Copy all files including `assets/` into the root of your GitHub Pages repository. Commit and push to `main`. In Settings → Pages choose `Deploy from a branch`, `main` and `/(root)` if not already configured.
 
 ```bash
-python3 -m http.server 8000
+git add index.html styles.css script.js assets README.md
+git commit -m "Update portfolio with verified PAF Skyviews case study and photos"
+git push origin main
 ```
 
-Then visit `http://localhost:8000`.
-
-## Publish to GitHub Pages
-
-**For your existing repository** `cheema14/alihassancheema.github.io`:
-
-1. Copy `index.html`, `styles.css`, `script.js`, and the `assets` folder to the **root** of your repository (not inside a nested folder).
-2. Commit and push to `main`.
-3. On GitHub, go to **Settings → Pages**.
-4. Choose **Deploy from a branch**, select `main` and `/(root)`, then save.
-5. The resulting project-site address will normally be `https://cheema14.github.io/alihassancheema.github.io/`.
-
-**For a cleaner URL** `https://cheema14.github.io/`, rename the repository to `cheema14.github.io` and follow the same Pages settings. If you rename, also update your repository remote URL locally.
-
-## Content notes
-
-- Metrics and project descriptions are based on the supplied resume and previous career details.
-- Illustrations are CSS/SVG conceptual graphics, **not screenshots** or representations of actual internal systems.
-- Proprietary source code and sensitive infrastructure details are intentionally excluded.
-- Contact email: `ali.hassancheema@gmail.com`.
-- Add your verified LinkedIn URL and a project-approved portrait if you want them shown.
-- Add only approved screenshots that contain no personal data, customer identifiers, API keys, internal addresses or other sensitive information.
-
-## Optional additions
-
-Put an approved resume in `assets/resume.pdf` and add a resume button linking to it in the hero. Add approved project screenshots under `assets/` and substitute the illustration sections in `index.html` with `<img>` elements using descriptive alt text.
+## Privacy
+Public screenshots were redacted; review every image yourself before public deployment. The original screenshots must **not** be copied to the repository. Personal profiles, permissions, and production data should never be uploaded without approval. External project URLs may require authentication.
